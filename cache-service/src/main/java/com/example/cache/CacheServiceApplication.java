@@ -8,6 +8,7 @@ public class CacheServiceApplication {
 
     public static void main(String[] args) {
         System.out.println("CacheServiceApplication");
+        System.out.println("CacheServiceApplication");
         SpringApplication.run(CacheServiceApplication.class, args);
     }
 }
